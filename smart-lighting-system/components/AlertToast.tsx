@@ -14,6 +14,7 @@ const iconMap = {
   online: <Wifi className="w-5 h-5 text-sky-400" />,
   offline: <WifiOff className="w-5 h-5 text-red-400" />,
   alarm_test: <Bell className="w-5 h-5 text-violet-400" />,
+  server_error: <WifiOff className="w-5 h-5 text-orange-400" />,
 };
 
 const colorMap = {
@@ -22,6 +23,7 @@ const colorMap = {
   online: "border-sky-500/50 bg-sky-950/60",
   offline: "border-red-500/50 bg-red-950/60",
   alarm_test: "border-violet-500/50 bg-violet-950/60",
+  server_error: "border-orange-500/50 bg-orange-950/60",
 };
 
 export default function AlertToast({ alerts, onDismiss }: Props) {
