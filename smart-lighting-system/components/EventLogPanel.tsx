@@ -13,6 +13,7 @@ const iconMap = {
   online: <Wifi className="w-3.5 h-3.5 text-sky-400 shrink-0" />,
   offline: <WifiOff className="w-3.5 h-3.5 text-red-400 shrink-0" />,
   heartbeat: <Heart className="w-3.5 h-3.5 shrink-0" style={{ color: "var(--text-muted)" }} />,
+  server_error: <WifiOff className="w-3.5 h-3.5 text-orange-400 shrink-0" />,
 };
 
 const dotColor = {
@@ -21,6 +22,7 @@ const dotColor = {
   online: "#0ea5e9",
   offline: "#ef4444",
   heartbeat: "#475569",
+  server_error: "#f97316",
 };
 
 export default function EventLogPanel({ events }: Props) {
